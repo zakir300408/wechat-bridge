@@ -5,6 +5,6 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
     "weflow-cli": "1.21.15",
-    "ws": "8.23.0"
+    "ws": "8.23.1"
   }
 }
